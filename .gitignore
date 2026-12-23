@@ -79,3 +79,8 @@ node_modules/
 # Succinct Network files and special proofs
 **/proofs/
 *verify_proof.json
+*-keypair.json
+id.json
+target/
+test-ledger/
+.env
